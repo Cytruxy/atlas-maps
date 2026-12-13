@@ -28,6 +28,12 @@ USGS data is in the public domain. Source: U.S. Geological Survey, 3D Elevation 
 Public land boundaries and owner classes come from the Protected Areas Database of the United States
 (PAD-US) 4.1, U.S. Geological Survey Gap Analysis Project. Public domain.
 
+## USDA NAIP imagery
+
+Optional satellite imagery packs are made from USDA National Agriculture Imagery Program (NAIP) aerial photos
+(0.6 m), via the Microsoft Planetary Computer archive. NAIP imagery is in the public domain.
+Source: U.S. Department of Agriculture, Farm Production and Conservation Business Center.
+
 ## US Census Bureau
 
 State outlines from the Cartographic Boundary Files (2024), public domain.
